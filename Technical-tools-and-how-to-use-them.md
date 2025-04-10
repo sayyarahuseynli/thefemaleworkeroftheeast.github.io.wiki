@@ -1,7 +1,6 @@
 ## AntConc
 ## Mallet 
-## Mallet
-## Twine [Twine Wireframe](file:///Users/sayyarahuseynli/Downloads/Read%20me%20(1).html)
+## [Twine](https://twinery.org/2/#/stories/b827dbeb-f961-4a05-a867-d29910546b31) 
 ## GitHub
 ## spaCy
 ## Jupyter Notebook
