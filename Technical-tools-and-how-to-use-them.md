@@ -1,5 +1,6 @@
-## AntConc
-<Background on the method
+>Background on the method
+
+Mallet was the first topic modeling tool that I used for the current project. 
 
 ## Mallet 
 What is Mallet? 
@@ -10,7 +11,7 @@ To I used this [tutorial](https://learn.scds.ca/text-analysis-3/lessons/mallet.h
 
 ## Python and spaCy
 
-After a few initial tests with Mallet I decided to pivot and use Python and spaCy for topic modeling. The tediousness of writing a code to break up the each of the documents into 1000 word chucks at logical stopping points, deterred me from using us as the main topic modeling method. As a result, I pivoted to using Python and spaCy for topic modeling, as there are more tutorials and guidelines of using it not only for topic modeling but also with text in Russian language. 
+After a few initial tests with Mallet, I decided to pivot and use Python and spaCy for topic modeling. The tediousness of writing a code to break up the each of the documents into 1000 word chucks at logical stopping points, deterred me from using us as the main topic modeling method. As a result, I pivoted to using Python and spaCy for topic modeling, as there are more tutorials and guidelines of using it not only for topic modeling but also with text in Russian language. 
 
 Please note that topic modeling using spaCy does NOT work on the recent Python version. For my purpose, I downgraded to version 3.12. 
 
@@ -26,7 +27,6 @@ For the pre-preprocessing of the text, I undertook the below steps:
 I documented my process in details in this Google Sheet [file](https://docs.google.com/spreadsheets/d/1WJqD3pefQvqm_7P4_fsjvtYJ_cCSSoVbIeO1uvRs0uo/edit?gid=0#gid=0). 
  
 ## [Twine](https://twinery.org/2/#/stories/b827dbeb-f961-4a05-a867-d29910546b31) See my twine wireframe here.
-
 ## GitHub
 ## spaCy
 ## python3
