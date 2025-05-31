@@ -2,14 +2,18 @@
 
 ## Technical support
 
-Lawrence Evalyn is the Text Mining Specialist at Research Data Services at Northeastern University Library. Lawrence has been an indispensable resource in helping me with coding using Python and spaCy. Despite the amount of obstacles in the course of our co-coding sessions, Lawrence helped me built confidence in my abilities to code and experiment with different techniques.
+Lawrence Evalyn is the Text Mining Specialist at Research Data Services at Northeastern University Library. Lawrence has been an indispensable resource, who helped me get started with Python and subsequently spaCy. Despite the amount of unexpected obstacles in the during our co-coding sessions, Lawrence never seizes to encourage me to continue my coding journey. As a result, I built confidence and skills to actualize the current project and undertake similar endeavors in the future.
+
+Additionally, I extend my deepest gratitude and appreciation to Dr. Julia Flanders and Dr. Sarah Connell, who created and facilitated two semester-long courses on Digital Humanities (DH) tools. These lessons, exposed me to the diversity of DH tools, and the creativity with which my colleagues utilized them to achieve their unique goals. 
 
 ## Scholarly support
 
-This project would not be possible without the support of my advisor Erina Megowan. Dr. Megowan has been advising my comprehensive exam list on the history of Russian Empire, Early Soviet Union, and ethnic minorities who lived across both political spaces. After starting the current project, Dr. Megowan agreed to give me contextual and user feedback, particularly on the primary source, along with the historical, political and social context. This support has been critical in making sense of the information contained in the brochure, The Female Worker of the East, but helped me identify contextual questions pertaining to data has was intentionally left our of the publication.
+This project would not be possible without the support of my advisor Erina Megowan. Dr. Megowan has been advising my comprehensive exam list on the cultural, gender, and minority histories of Russian Empire and the Early Soviet Union. As the current project covers the same timeline as my comprehensive field, I approached Dr. Megowan for contextual feedback. Dr. Megowan's feedback and comments, assisted me contextualizing primary source and project narrative. This support has been critical in making sense of historical timeframe during which "The Female Worker of the East" was published. 
 
 ## User feedback 
 
+So many people kindly shared their time and intellectual resources to provide user feedback to me. Among them are my colleagues from DH course, who saw multiple iterations of the current project and shared thoughtful advice and suggestions. My Ph.D. colleague, Ayah Aboelela helped me think through the contextual framing surrounding the Muslim women, who are represented in the brochures. And lastly, my mom, Arzu Huseynova, a Russian language and literature instructor, helped me critically assess the topic-modeling outputs, by asking clarifying and guiding questions.
+
 ## Other support
 
-## About the author
+Special thanks to my husband Denny Poliferno, who is self-taught coding specialist working in the medical field. As a beginner coder, I struggled a lot with the mark up language in the beginning, but Denny was always there to direct my attention to that extra comma, space or the incorrect file path. 
