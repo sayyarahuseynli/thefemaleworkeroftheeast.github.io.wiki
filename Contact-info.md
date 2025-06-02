@@ -1,0 +1,2 @@
+Please feel free to share your comments and feedback in the comments section here, or over email.
+I can be reached at huseynli.s@northeastern.edu. I typically respond within 2-3 business days. Thank you!
