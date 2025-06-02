@@ -1,5 +1,3 @@
-## More on the digital methods
-
 Mallet was the first topic modeling tool that I used for the current project. 
 
 ### Mallet 
