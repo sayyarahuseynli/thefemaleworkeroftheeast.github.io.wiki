@@ -26,7 +26,7 @@ For the pre-preprocessing of the text, I undertook the below steps:
 
 I documented my process in details in this Google Sheet [file](https://docs.google.com/spreadsheets/d/1WJqD3pefQvqm_7P4_fsjvtYJ_cCSSoVbIeO1uvRs0uo/edit?gid=0#gid=0). 
  
-### See my twine wireframe below.
+### See my twine wireframe below. (coming soon)
 
 
 ### Gensim
