@@ -1,1 +1,1 @@
-Welcome to the thefemaleworkeroftheeast.github.io wiki!
+The publisher of the primary source is an organization called Охрана материнства и младенчества (trans: Maternity and Babyhood protection). More information here: 
